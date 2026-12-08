@@ -54,10 +54,10 @@ tspan {
 </defs>
 <rect width="370" height="10" x="20" y="60" rx="5" ry="5" fill='#ccc' />
 <g clip-path="url(#roundedClip)">
-    <rect x="20" y="60" width="210" height="10" fill="#E22837"> <title>mcfunction 56.73%</title> </rect>
-    <rect x="230" y="60" width="122" height="10" fill="#e34c26"> <title>HTML 33.03%</title> </rect>
-    <rect x="352" y="60" width="21" height="10" fill="#f1e05a"> <title>JavaScript 5.62%</title> </rect>
-    <rect x="373" y="60" width="14" height="10" fill="#3572A5"> <title>Python 3.84%</title> </rect>
+    <rect x="20" y="60" width="210" height="10" fill="#E22837"> <title>mcfunction 56.70%</title> </rect>
+    <rect x="230" y="60" width="122" height="10" fill="#e34c26"> <title>HTML 33.02%</title> </rect>
+    <rect x="352" y="60" width="21" height="10" fill="#f1e05a"> <title>JavaScript 5.67%</title> </rect>
+    <rect x="373" y="60" width="14" height="10" fill="#3572A5"> <title>Python 3.83%</title> </rect>
     <rect x="387" y="60" width="2" height="10" fill="#178600"> <title>C# 0.46%</title> </rect>
     <rect x="389" y="60" width="1" height="10" fill="#b07219"> <title>Java 0.28%</title> </rect>
     <rect x="390" y="60" width="0" height="10" fill="#3178c6"> <title>TypeScript 0.02%</title> </rect>
@@ -65,13 +65,13 @@ tspan {
 </g>
 <g id="lang_legend">
 <circle cx="30" cy="100" r="6" fill="#E22837" />
-<text x="46" y="104" font-size="13" font-family="system-ui, -apple-system, sans-serif" fill='currentColor'><tspan>mcfunction</tspan> 56.73%</text>
+<text x="46" y="104" font-size="13" font-family="system-ui, -apple-system, sans-serif" fill='currentColor'><tspan>mcfunction</tspan> 56.70%</text>
 <circle cx="225" cy="100" r="6" fill="#e34c26" />
-<text x="241" y="104" font-size="13" font-family="system-ui, -apple-system, sans-serif" fill='currentColor'><tspan>HTML</tspan> 33.03%</text>
+<text x="241" y="104" font-size="13" font-family="system-ui, -apple-system, sans-serif" fill='currentColor'><tspan>HTML</tspan> 33.02%</text>
 <circle cx="30" cy="124" r="6" fill="#f1e05a" />
-<text x="46" y="128" font-size="13" font-family="system-ui, -apple-system, sans-serif" fill='currentColor'><tspan>JavaScript</tspan> 5.62%</text>
+<text x="46" y="128" font-size="13" font-family="system-ui, -apple-system, sans-serif" fill='currentColor'><tspan>JavaScript</tspan> 5.67%</text>
 <circle cx="225" cy="124" r="6" fill="#3572A5" />
-<text x="241" y="128" font-size="13" font-family="system-ui, -apple-system, sans-serif" fill='currentColor'><tspan>Python</tspan> 3.84%</text>
+<text x="241" y="128" font-size="13" font-family="system-ui, -apple-system, sans-serif" fill='currentColor'><tspan>Python</tspan> 3.83%</text>
 <circle cx="30" cy="148" r="6" fill="#178600" />
 <text x="46" y="152" font-size="13" font-family="system-ui, -apple-system, sans-serif" fill='currentColor'><tspan>C#</tspan> 0.46%</text>
 <circle cx="225" cy="148" r="6" fill="#b07219" />
